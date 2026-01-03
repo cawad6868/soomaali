@@ -1,0 +1,150 @@
+:root{
+    --primiry color: #cd0102
+    --secendor color:rgb(63,63,66);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+    line-height: 1.4;
+    color: #fff;
+}
+.navbar{
+    width: 100%;
+    height: auto;
+    background-color: #cd0102;
+}
+.nav-lef{
+    display: flex;
+    align-items: center ;
+}
+li{
+    list-style: none;
+    margin: 0 15px;
+}
+a{
+    text-decoration: none;
+    color: #fff;
+}
+.nav-lef{
+    flex: 1;
+    font-size: 15px;
+}
+.nav-brand{
+    background-color: #cd0102;
+    padding: 15px;
+}
+.news{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-gap: 5px;
+    margin: 10px 10px 0 10px;
+}
+.news h2 p{
+    padding: 10px;
+}
+.qaybta img{
+    width: 500px;
+    height: 100%;
+}
+.heading{
+    color: black;
+}
+.list{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-gap: 10px;
+    margin: 50px 5px 0 10px ;
+    max-width: 1600px;
+    width: 100%;
+}
+.list h3{
+    color: black;
+}
+.list img{
+    height: 250px;
+    width: 250px;
+}
+.logo{
+    background-color: #cd0102;
+    padding: 20px;
+}
+.sub-foter{
+    background-color: rgb(63,63,66);
+    padding: 10px;
+}
+.mini-foter{
+    background-color: rgb(63,63,66);
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    font-size: 16px;
+    padding: 30px;
+}
+.mini-foter p{
+    margin: 15px;
+}
+.copyright{
+    background-color: rgb(63,63,66);
+    padding: 0 0 0 10px;
+}
+
+/* ============================= */
+/* RESPONSIVE (KALIYA LAGU DARAY) */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 992px){
+
+    .news{
+        grid-template-columns: 1fr;
+    }
+
+    .qaybta img{
+        width: 100%;
+        height: auto;
+    }
+
+    .list{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .mini-foter{
+        grid-template-columns: repeat(2,1fr);
+        text-align: center;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px){
+
+    .nav-lef{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .news{
+        grid-template-columns: 1fr;
+    }
+
+    .qaybta img{
+        width: 100%;
+        height: auto;
+    }
+
+    .list{
+        grid-template-columns: 1fr;
+    }
+
+    .list img{
+        width: 100%;
+        height: auto;
+    }
+
+    .mini-foter{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
